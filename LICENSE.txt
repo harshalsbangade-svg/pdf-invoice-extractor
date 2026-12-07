@@ -1,0 +1,72 @@
+PROPRIETARY SOFTWARE LICENSE
+
+AI INVOICE EXTRACTOR PRO
+Version 1.0.0
+
+Copyright (c) 2026 AI Invoice Extractor Pro. All rights reserved.
+
+1. LICENSE GRANT
+
+Upon purchasing a valid license, the purchaser receives a limited, non-exclusive, non-transferable license to install and use the software for personal or internal business purposes.
+
+2. PERMITTED USE
+
+The purchaser may:
+
+- Install and run the software.
+- Modify local configuration settings.
+- Use the application for invoice processing.
+- Use extracted information in personal or business workflows.
+- Make reasonable local modifications for internal use.
+
+3. RESTRICTIONS
+
+The purchaser may not:
+
+- Resell or redistribute the software.
+- Share, publish, or publicly distribute the source code.
+- Repackage the application for commercial distribution.
+- Sell modified or unmodified copies.
+- Remove copyright or ownership notices.
+- Claim authorship of the original software.
+
+4. INTELLECTUAL PROPERTY
+
+The original application source code, documentation, and branding remain the property of their respective rights holders.
+
+Third-party dependencies and services remain subject to their own licenses and terms.
+
+5. API SERVICES
+
+The software may connect to third-party services, including Groq and OpenAI.
+
+The purchaser is responsible for:
+
+- Obtaining their own API credentials.
+- Paying applicable API usage charges.
+- Complying with third-party service terms.
+- Protecting API keys and confidential documents.
+
+6. DATA AND PRIVACY
+
+The purchaser is responsible for determining whether invoice documents may be transmitted to their selected AI provider.
+
+The software is provided as a document-processing tool. It does not guarantee complete extraction accuracy or accounting correctness.
+
+7. NO WARRANTY
+
+The software is provided "AS IS", without warranties of any kind, express or implied, to the maximum extent permitted by applicable law.
+
+8. LIMITATION OF LIABILITY
+
+To the maximum extent permitted by applicable law, the software author is not liable for indirect, incidental, or consequential damages arising from the use of the software.
+
+9. TERMINATION
+
+This license terminates automatically if the purchaser materially violates its terms.
+
+10. CONTACT
+
+For licensing questions, contact the seller through the support channel provided with the purchase.
+
+END OF LICENSE
